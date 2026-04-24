@@ -94,7 +94,5 @@ class ForceDirectedGraph {
         .attr('cx', d => d.x)
  		    .attr('cy', d => d.y);
         });
- 
-
     }
   }
